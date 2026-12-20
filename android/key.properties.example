@@ -1,0 +1,10 @@
+# Copy this file to android/key.properties and fill in your real release keystore values.
+# NEVER commit android/key.properties or any *.jks / *.keystore file.
+# Alternatively, leave android/key.properties absent and set env vars:
+#   DAYPULSE_STORE_FILE, DAYPULSE_STORE_PASSWORD, DAYPULSE_KEY_ALIAS, DAYPULSE_KEY_PASSWORD
+
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=YOUR_KEY_ALIAS
+# Relative to the android/ directory, or an absolute path.
+storeFile=upload-keystore.jks

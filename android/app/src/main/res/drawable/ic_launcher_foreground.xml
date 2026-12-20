@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer neutral clock ring centered inside 24..84 safe zone -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5" />
+    <!-- Subtle pulse waveform across center -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,55 L44,55 L49,43 L55,66 L61,48 L65,55 L74,55"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4" />
+</vector>
